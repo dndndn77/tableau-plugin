@@ -1,0 +1,22 @@
+{
+  "name": "tableau-plugin-self-hosted",
+  "version": "1.2.1",
+  "description": "Explore Tableau content and generate/modify Tableau workbooks through the hosted Tableau MCP server.",
+  "author": {
+    "name": "Salesforce, Inc."
+  },
+  "repository": "https://github.com/tableau/tableau-plugin",
+  "privacyPolicyUrl": "https://www.salesforce.com/company/legal/privacy/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "tableau",
+    "analytics",
+    "bi",
+    "mcp",
+    "data",
+    "workbook",
+    "dashboard",
+    "authoring"
+  ],
+  "displayName": "Tableau (SelfHosted)"
+}

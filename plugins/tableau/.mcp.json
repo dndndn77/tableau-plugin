@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "TableauSelfHosted": {
+      "type": "http",
+      "url": "https://tableau.g-stat.co.il:3927/tableau-mcp"
+    }
+  }
+}
